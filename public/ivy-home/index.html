@@ -27,16 +27,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44
 /* notice */
 .notice{background:var(--green-dark);color:#fff;font-size:13px;padding:8px 16px;line-height:1.5}
 .notice strong{font-weight:700}
-.notice-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px}
-.notice-text{flex:1;text-align:center}
-.notice-alt-btn{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--green-dark);font-weight:700;font-size:12.5px;line-height:1.4;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.95);white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.18)}
-.notice-alt-btn:hover{background:var(--green-pale);color:var(--green-dark)}
-.notice-alt-btn .arr{font-weight:900}
-@media (max-width:700px){
-  .notice-in{flex-wrap:wrap;justify-content:flex-end;gap:8px}
-  .notice-text{flex-basis:100%;text-align:center;order:1}
-  .notice-alt-btn{order:2;margin-left:auto;font-size:12px;padding:6px 12px}
-}
+.notice-in{max-width:1180px;margin:0 auto;text-align:center}
 /* header */
 header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
 .header-in{display:flex;align-items:center;gap:18px;padding:10px 0}
@@ -280,7 +271,7 @@ footer .f-carbon-cap{font-size:12px;margin-top:7px;line-height:1.5}
 </head>
 <body>
 
-<div class="notice"><div class="notice-in"><span class="notice-text">これはホームページ改善のご提案用プロトタイプです（吉源株式会社 作成）｜ 最終公開先想定： <strong>jppp.jp/ivy-home</strong> ｜ 物件写真はイメージです</span><a class="notice-alt-btn" href="https://jppp.jp/ivy-home-v2/" target="_blank" rel="noopener">もう一つの新デザイン案はこちら <span class="arr" aria-hidden="true">→</span></a></div></div>
+<div class="notice"><div class="notice-in">これはホームページ改善のご提案用プロトタイプです（吉源株式会社 作成）｜ 最終公開先想定： <strong>jppp.jp/ivy-home</strong> ｜ 物件写真はイメージです</div></div>
 
 <header class="site">
   <div class="wrap header-in">
