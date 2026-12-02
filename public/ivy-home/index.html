@@ -27,7 +27,10 @@ button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44
 /* notice */
 .notice{background:var(--green-dark);color:#fff;font-size:13px;padding:8px 16px;line-height:1.5}
 .notice strong{font-weight:700}
-.notice-in{max-width:1180px;margin:0 auto;text-align:center}
+.notice-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.notice-text{flex:1;text-align:center;min-width:min(100%,300px)}
+.notice-btn{background:#fff;color:var(--green-dark);font-weight:700;font-size:13px;padding:6px 15px;border-radius:999px;white-space:nowrap;flex-shrink:0;margin-left:auto}
+.notice-btn:hover{background:var(--green-pale)}
 /* header */
 header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
 .header-in{display:flex;align-items:center;gap:18px;padding:10px 0}
@@ -271,7 +274,7 @@ footer .f-carbon-cap{font-size:12px;margin-top:7px;line-height:1.5}
 </head>
 <body>
 
-<div class="notice"><div class="notice-in">これはホームページ改善のご提案用プロトタイプです（吉源株式会社 作成）｜ 最終公開先想定： <strong>jppp.jp/ivy-home</strong> ｜ 物件写真はイメージです</div></div>
+<div class="notice"><div class="notice-in"><span class="notice-text">これはホームページ改善のご提案用プロトタイプです（吉源株式会社 作成）｜ 最終公開先想定： <strong>jppp.jp/ivy-home</strong> ｜ 物件写真はイメージです</span><a class="notice-btn" href="https://aiea.cc.cd/ivy-home2/" target="_blank" rel="noopener">もう一つの新デザイン案はこちら →</a></div></div>
 
 <header class="site">
   <div class="wrap header-in">
